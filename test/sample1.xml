@@ -1,0 +1,12 @@
+<Product id="p_99">
+    <name>Wireless Headphones</name>
+    <price currency="USD">149.99</price>
+    <stock>
+        <warehouse>A1</warehouse>
+        <quantity>450</quantity>
+    </stock>
+    <tags>
+        <tag>electronics</tag>
+        <tag>audio</tag>
+    </tags>
+</Product>

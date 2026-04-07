@@ -1,0 +1,5 @@
+# Protobuf Java runtime
+protobuf-java==4.34.0
+
+# JDK requirement
+java>=17

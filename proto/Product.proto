@@ -1,0 +1,20 @@
+syntax='proto3';
+package com.example;
+
+message Product{
+    string id=1;
+    string name=2;
+    Price price=3;
+    Stock stock=4;
+    repeated string tags=5;
+
+}
+message Price {
+    double amount = 1;
+    string currency = 2;
+}
+message Stock{
+    string warehouse=1;
+    int32 quantity=2;
+
+}

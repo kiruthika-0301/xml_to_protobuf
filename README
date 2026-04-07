@@ -1,0 +1,30 @@
+# XML to Protobuf Converter
+
+This Java project provides a utility to **convert XML files into Protocol Buffers (Protobuf) messages** dynamically using descriptors.
+
+
+---
+
+## **Requirements**
+
+- Java JDK 17 or above
+- Apache Maven (optional, for dependency management)
+- Protobuf Java runtime `protobuf-java-4.34.0.jar`
+- Pre-generated protobuf `.java` files for your schema (must match package)
+
+---
+
+## **Setup Instructions**
+
+1. **Generate Protobuf Java files**  
+
+   Make sure your `.proto` file has the correct `package`:
+
+   ```proto
+   syntax = "proto3";
+   package com.example.protobuf;
+
+   message Person {
+       string name = 1;
+       int32 age = 2;
+   }
